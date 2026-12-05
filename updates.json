@@ -1,6 +1,211 @@
 {
   "updates": [
     {
+      "date": "2026-12-05",
+      "version": "0.1.43",
+      "title": {
+        "ro": "Temnițe pe Greu și pescuit",
+        "en": "Hard dungeons and fishing"
+      },
+      "items": [
+        {
+          "type": "new",
+          "ro": "Temnițele pe Greu: după ce învingi bossul final al Minei Gnomilor sau al Bolții Comorii, la intrare alegi Normal sau Greu. Pe Greu mobii sunt mai tari, dau ×1,5 monede și XP, iar bossii lasă „Cristal de gnom” sau „Aur blestemat” (dublu la primul boss din zi). Bossul final mai lasă rar o rețetă pentru clasa ta (5%, plus 2% la fiecare temniță terminată fără rețetă, până la 20%). Cu rețeta și materialele faci la forjă, în tabul nou „Temnițe”, una dintre cele 12 arme și piese portocalii, cu bonusuri la întâmplare, plus un bonus de set când porți arma și piesa a doua din aceeași temniță.",
+          "en": "Dungeons on Hard: once you beat the final boss of the Gnome Mine or the Treasure Vault, you choose Normal or Hard at the entrance. On Hard the mobs are tougher and give x1.5 coins and XP, and the bosses drop Gnome crystal or Cursed gold (double on the first boss of the day). The final boss also rarely drops a recipe for your class (5%, plus 2% for every dungeon finished without one, up to 20%). With the recipe and the materials you craft, at the forge in the new \"Dungeons\" tab, one of 12 orange weapons and off-hand pieces with random bonuses, plus a set bonus when you wear the weapon and the off-hand piece of the same dungeon."
+        },
+        {
+          "type": "better",
+          "ro": "Pagina de informații a forjei arată acum direct șansele de raritate și valorile bonusurilor, plus o secțiune nouă pentru armele de boss cu rețetă: ce bonusuri pot ieși pe fiecare piesă, pentru Mina Gnomilor și Bolta Comorii. Lista de rețete a fost scoasă de acolo.",
+          "en": "The forge info page now goes straight to the rarity chances and bonus values, plus a new section for the boss weapons made from recipes: which bonuses each piece can roll, for the Gnome Mine and the Treasure Vault. The recipe list was removed from it."
+        },
+        {
+          "type": "fix",
+          "ro": "În engleză, pagina „Despre pescuit” arăta raritatea peștilor în română.",
+          "en": "In English, the \"About fishing\" page showed the fish rarity in Romanian."
+        },
+        {
+          "type": "fix",
+          "ro": "Semnul „!” pentru realizări de pe avatar nu mai stă sub insigna VIP.",
+          "en": "The \"!\" achievement mark on the avatar no longer sits under the VIP badge."
+        },
+        {
+          "type": "new",
+          "ro": "Pe Greu, mobii din temnițe au o aură: un inel roșu de foc la picioare (mai mare la bossi), ca să știi din prima că sunt mai puternici.",
+          "en": "On Hard, dungeon mobs have an aura: a red ring of fire at their feet (bigger on bosses), so you can tell at once that they are stronger."
+        },
+        {
+          "type": "better",
+          "ro": "Pagina unei piese de temniță arată și bonusul de set: verde când porți arma și piesa a doua din aceeași temniță, portocaliu (inactiv) altfel.",
+          "en": "A dungeon piece's page now also shows its set bonus: green when you wear the weapon and off-hand piece of the same dungeon, orange (inactive) otherwise."
+        },
+        {
+          "type": "better",
+          "ro": "Pagina unui obiect arată acum iconița lui, într-un chenar în culoarea rarității, iar statisticile stau pe rânduri, cu valorile aliniate într-o coloană.",
+          "en": "An item's page now shows its icon in a frame of its rarity colour, and the stats sit in rows with the values lined up in a column."
+        },
+        {
+          "type": "fix",
+          "ro": "Arcul nu mai stă strâmb în pagina eroului după ce îl dai jos și îl echipezi din nou.",
+          "en": "The bow no longer sits crooked on the hero page after you take it off and equip it again."
+        },
+        {
+          "type": "better",
+          "ro": "Forja și nicovala au acum un singur buton: după ce construiești nicovala, rafinarea armelor e un tab nou, „Rafinare”, în pagina forjei.",
+          "en": "The forge and the anvil now share one button: once the anvil is built, weapon refining is a new \"Refine\" tab on the forge page."
+        },
+        {
+          "type": "new",
+          "ro": "Poțiunea mare de viață: o sticlă roșie mai mare, care îți umple 70% din viață în 3 secunde. Se face la bancul de lucru din 5 Sunătoare, 1 lemn de cedru și 25 de monede. Butonul de poțiune bea întâi poțiunile mici și le păstrează pe cele mari.",
+          "en": "The large health potion: a bigger red bottle that refills 70% of your health in 3 seconds. Make it at the workbench from 5 St John's wort, 1 cedar wood and 25 coins. The potion button drinks the small ones first and keeps the large ones."
+        },
+        {
+          "type": "new",
+          "ro": "Vânătorul și Magul au acum și ei o piesă în locul scutului: Vânătorul o tolbă de săgeți pe spate (atac și șansă de critic), Magul un grimoar la brâu (atac și viteză de atac). Sunt pe patru tieruri, de piele, cupru, fier și aur: cele de piele la bancul de lucru, restul la forjă, lângă scuturi. Când alegi clasa, primești tolba sau grimoarul de piele.",
+          "en": "The Hunter and the Mage now have their own piece in the shield's slot: the Hunter a quiver of arrows on the back (attack and crit chance), the Mage a grimoire at the belt (attack and attack speed). They come in four tiers, leather, copper, iron and gold: leather at the workbench, the rest at the forge, next to the shields. Choosing a class gives you the leather quiver or grimoire."
+        },
+        {
+          "type": "new",
+          "ro": "Bolta Comorii, temnița de sub palatul Valdoriei: după ce învingi căpetenia jefuitorilor, cheia ei deschide ușa de bronz din spatele tronului: canatele se dau în lături și în spatele lor se aprinde un portal albastru. Înăuntru te așteaptă Paznicul Comorii, un golem care la jumătatea vieții își pierde brațul și începe să arunce bolovani (ieși din cercul portocaliu de pe jos), și Sarvan, pe tronul din sala tezaurului. Trei questuri noi duc povestea până la el, iar după ce îl învingi se deschide, la fel, ușa unei scurtături înapoi în piața orașului, iar bolta apare pe harta ținuturilor: de atunci poți merge direct în ea de la orice poartă de călătorie. La prima victorie, Sarvan lasă o armă legendară pe clasa ta: Spada, Arcul (cu aripi de aur) sau Sceptrul Vistiernicului.",
+          "en": "The Treasure Vault, the dungeon under the Valdoria palace: once you beat the raider chief, their key opens the bronze door behind the throne: its leaves swing open and a blue portal lights up behind them. Inside waits the Treasure Warden, a golem that loses its arm at half health and starts throwing boulders (step out of the orange circle on the ground), and Sarvan, on the throne of the treasure hall. Three new quests take the story to him, and beating him opens, the same way, the door of a shortcut back to the city square, and the vault shows up on the map of the realms: from then on you can travel straight there from any travel gate. On the first win Sarvan drops a legendary weapon for your class: the Treasurer's Sword, Bow (with golden wings) or Sceptre."
+        },
+        {
+          "type": "new",
+          "ro": "Mina Gnomilor apare pe harta ținuturilor, sub Munții Cenușii. Prima dată intri pe jos, prin ușa din munți; după ce învingi Maistrul minei o poți alege direct de la orice poartă de călătorie.",
+          "en": "The Gnome Mine is on the map of the realms, under the Ashen Mountains. The first time you walk in through the door in the mountains; once you beat the Mine Foreman you can travel there straight from any travel gate."
+        },
+        {
+          "type": "fix",
+          "ro": "Pagina „Evenimente” arată doar evenimentele active: Îmbunătățirea materialelor și clasamentul ei apar în weekendul evenimentului (și câteva zile după, cât mai ai premii de luat), iar când nu e niciun eveniment pagina o spune.",
+          "en": "The Events page only shows events that are on: the Material Upgrade and its ranking appear during the event weekend (and a few days after, while you still have prizes to take), and when no event is on the page says so."
+        },
+        {
+          "type": "new",
+          "ro": "Pescuit la lacul din Valea Verde: fă-ți o undiță la bancul de lucru, apropie-te de cercurile de pe apă și prinde bibani, crapi, știuci sau rarul păstrăv auriu într-un mini-joc nou, „Balta”: arunci lângă umbrele peștilor, citești pluta, ții firul la tensiunea potrivită, iar fiecare pește se luptă altfel (știuca țâșnește, păstrăvul sare). Fiecare captură are greutate, recorduri și bonus pentru captura perfectă. „Cartea pescarului” (din pagina bălții sau de la undiță) ține colecția ta: câți pești ai prins din fiecare fel și recordul de greutate, plus clasamentul celor mai mari pești din joc, pe fiecare fel și per total. Trei undițe: prima se face la bancul de lucru, iar din lac poți scoate, cu noroc, undița de argint și apoi pe cea de aur; cu o undiță mai bună firul se întinde mai greu, peștele vine mai repede și mușcă pești mai mari. Butonul nou „Info” de la baltă arată cum câștigi fiecare undiță, ce face și șansele fiecărui pește. Peștii se gătesc la focul de tabără din campament sau la focul din fața casei (de la nivelul 1; Fântâna norocului s-a mutat puțin mai la sud) și dau bonusuri pe timp: viteză la tăiat și minat, viață, damage sau mai multe resurse și monede. Quest nou: „Prima captură”, plus 2 realizări.",
+          "en": "Fishing at the Green Valley lake: make a rod at the workbench, walk up to the ripples on the water and catch perch, carp, pike or the rare golden trout in a new mini-game, \"The Pond\": cast near the fish shadows, read the float and keep the line at the right tension, with every fish fighting its own way (the pike dashes, the trout jumps). Every catch has a weight, records and a bonus for a perfect catch. The \"Fisher's Book\" (from the pond page or the rod) keeps your collection: how many of each kind you caught and your weight record, plus a ranking of the biggest fish in the game, per kind and overall. Three rods: the first is made at the workbench, and with some luck you pull the silver rod and then the golden one out of the lake; a better rod tightens slower, reels the fish in faster and brings bigger fish. The new \"Info\" button on the pond shows how to win each rod, what it does and the chances of every fish. Cook the fish at the camp's fire or at the fire in front of the house (from house level 1; the Fountain of Luck moved a little south) for timed bonuses: chopping and mining speed, health, damage or more resources and coins. New quest: \"First Catch\", plus 2 achievements."
+        },
+        {
+          "type": "better",
+          "ro": "Cercetare: toporul și târnăcopul de aur costă acum 2 puncte de cercetare fiecare (în loc de 1), ca punctele rămase să fie o rezervă pentru uneltele de mai târziu. Cine le are deja le păstrează.",
+          "en": "Research: the gold axe and gold pickaxe now cost 2 research points each (instead of 1), so spare points are saved for the tools to come. Anyone who already has them keeps them."
+        },
+        {
+          "type": "new",
+          "ro": "Smaraldele valorează mai mult: în Magazin apare Sacul garantat verde (100 de smaralde, unul pe zi), iar pachetul de monede dă de trei ori mai mult. Fiecare nivel VIP crește șansele de piese mai bune în sacii din Magazin (la VIP 10: albastru sau mai bun 32% în loc de 15%).",
+          "en": "Emeralds are worth more: the Shop now sells the Guaranteed green sack (100 emeralds, one a day), and the coin pack gives three times as much. Every VIP level raises the odds of better pieces in the Shop sacks (at VIP 10: blue or better 32% instead of 15%)."
+        },
+        {
+          "type": "new",
+          "ro": "Rafinare sigură: o dată pe zi, plătești în smaralde și treapta de rafinare reușește sigur, fără să pierzi materiale.",
+          "en": "Sure refining: once a day, pay in emeralds and the refine step is sure to work, with no materials lost."
+        },
+        {
+          "type": "new",
+          "ro": "Reînvie aici: după moarte poți reînvia pe loc pentru 10 smaralde și primești înapoi XP-ul pierdut.",
+          "en": "Revive here: after dying you can revive on the spot for 10 emeralds and get the lost XP back."
+        },
+        {
+          "type": "new",
+          "ro": "Cosmetice VIP: de la VIP 7 numele tău apare auriu în clasamente și în arenă, iar de la VIP 9 avatarul primește rama VIP, cu coroniță și smaralde, și rândul tău din clasamentul PvP are ramă aurie.",
+          "en": "VIP cosmetics: from VIP 7 your name shows in gold in the rankings and the arena, and from VIP 9 your avatar gets the VIP frame with a crown and emeralds, and your PvP ranking row gets a gold frame."
+        },
+        {
+          "type": "new",
+          "ro": "Realizări: 39 de obiective în tot jocul (luptă, adunat, erou, echipament, casă, turn, arenă), cu monede și smaralde ca recompensă, într-un tab nou pe pagina eroului. Cinci realizări grele dau un titlu, pe care îl alegi și care apare lângă numele tău în clasamente și în arenă.",
+          "en": "Achievements: 39 goals across the game (combat, gathering, hero, gear, house, tower, arena) with coins and emeralds as rewards, in a new tab of the hero page. Five hard ones give a title you can pick, shown next to your name in the rankings and the arena."
+        },
+        {
+          "type": "better",
+          "ro": "Magazin reorganizat: taburi separate pentru Smaragde și Monede, fiecare cu categorii (Cumpără, Echipament, Modă, Confort; Consumabile, Resurse, Gratuit, Vinde), ca să găsești repede ce cauți fără să derulezi mult.",
+          "en": "Shop reorganised: separate Emeralds and Coins tabs, each with categories (Buy, Gear, Fashion, Comfort; Consumables, Resources, Free, Sell), so you find things quickly without long scrolling."
+        },
+        {
+          "type": "fix",
+          "ro": "Clasamentul arenei afișează corect insigna VIP lângă nume, în locul unui cod de culoare.",
+          "en": "The arena ranking now shows the VIP badge next to the name properly, instead of a colour code."
+        },
+        {
+          "type": "new",
+          "ro": "+5 sloturi de inventar pentru totdeauna, în Magazin, pe 150 de smaralde (de cel mult două ori).",
+          "en": "+5 permanent inventory slots in the Shop, for 150 emeralds (up to twice)."
+        },
+        {
+          "type": "better",
+          "ro": "Schimbarea clasei la altar: prima schimbare rămâne gratis, următoarele costă 300 de smaralde (cu confirmare). Nivelurile skill-urilor se păstrează pentru fiecare clasă.",
+          "en": "Changing class at the altar: the first change stays free, the next ones cost 300 emeralds (with a confirm tap). Skill levels are kept for every class."
+        },
+        {
+          "type": "fix",
+          "ro": "Armele de aur se pot rafina la nicovală (cer lingouri de aur).",
+          "en": "Gold weapons can be refined at the anvil (they take gold ingots)."
+        },
+        {
+          "type": "new",
+          "ro": "Pagina eroului: inventarul, statisticile, măiestria și skill-urile sunt acum taburi pe aceeași pagină, iar eroul tău stă în mijloc în 3D, cu tot ce poartă. Trage cu degetul ca să-l rotești. Avatarul din joc deschide direct statisticile.",
+          "en": "Hero page: the inventory, stats, mastery and skills are now tabs on one page, and your hero stands in the middle in 3D with everything worn. Drag to turn the hero around. The avatar opens the stats directly."
+        },
+        {
+          "type": "better",
+          "ro": "Paginile au un fundal nou: lemn închis cu ramă sculptată, bandă de alamă și colțuri de fier, în locul pergamentului.",
+          "en": "The pages have a new background: dark wood in a carved frame with a brass inlay and iron corners, instead of the parchment."
+        },
+        {
+          "type": "better",
+          "ro": "Toate paginile au acum același aspect: același X, aceleași taburi și butoane, cartonașe cu ramă aurie. Paginile se deschid lin, butoanele se apasă vizibil, iar monedele și smaraldele primite zboară spre contor.",
+          "en": "All pages now share one look: the same X, the same tabs and buttons, cards with a gold rim. Pages open smoothly, buttons visibly press, and the coins and emeralds you receive fly to their counter."
+        },
+        {
+          "type": "new",
+          "ro": "Comparație la echipament: vezi cu verde și roșu ce câștigi și ce pierzi față de piesa purtată, o săgeată verde arată piesele mai bune, iar butonul ECHIPEAZĂ le pune pe toate.",
+          "en": "Gear comparison: green and red show what you gain and lose against the worn piece, a green arrow marks better pieces and the EQUIP button puts them all on."
+        },
+        {
+          "type": "new",
+          "ro": "Unde găsesc? La casă, la craft și la cercetarea uneltelor, un material lipsă îți arată hărțile și cine îl dă, iar „Arată drumul” te duce acolo cu săgeata.",
+          "en": "Where to find? On the house, crafting and tool research pages a missing material shows the maps and what gives it, and \"Show the way\" leads you there with the arrow."
+        },
+        {
+          "type": "better",
+          "ro": "Semne pe butoane: roșu când ai o recompensă în Evenimente, săgeată verde când poți construi casa, cerceta ceva sau echipa o piesă mai bună.",
+          "en": "Badges on the buttons: red when a reward waits in Events, a green arrow when you can build the house, research something or equip a better piece."
+        },
+        {
+          "type": "new",
+          "ro": "Butonul Înapoi al telefonului închide pagina deschisă.",
+          "en": "The phone's Back button closes the open page."
+        },
+        {
+          "type": "new",
+          "ro": "Evenimente de drop dublu: cât țin, toți jucătorii au sus în dreapta buff-ul ×2, iar mobii, copacii și pietrele lasă de două ori mai multe iteme. Le anunțăm pe site și pe Discord.",
+          "en": "Double drop events: while one runs, every player has the ×2 buff at the top right, and mobs, trees and rocks drop twice as many items. We announce them on the site and on Discord."
+        },
+        {
+          "type": "better",
+          "ro": "Buff-urile eroului se văd mai clar: iconițele nu mai sunt întunecate, iar timpul rămas stă sub ele.",
+          "en": "The hero buffs are easier to read: the icons are no longer dark and the time left sits under them."
+        },
+        {
+          "type": "fix",
+          "ro": "Mesajele lungi de pe ecran nu mai ies din chenarul lor.",
+          "en": "Long on-screen messages no longer run out of their box."
+        },
+        {
+          "type": "better",
+          "ro": "Cât ai o pagină deschisă, butoanele și barele jocului se ascund; rămân doar monedele și smaraldele.",
+          "en": "While a page is open, the game buttons and bars hide; only the coins and emeralds stay."
+        },
+        {
+          "type": "better",
+          "ro": "Teleportul spre casă din inventar are acum iconița și numele lui, ca să nu se confunde cu butonul HOME.",
+          "en": "The teleport home in the inventory now has its own icon and name, so it is not mistaken for the HOME button."
+        },
+        {
+          "type": "better",
+          "ro": "Texte mai mari pe telefon: numele obiectelor pe două rânduri, XP-ul în procente și obiectivul questului mai ușor de citit.",
+          "en": "Larger texts on the phone: item names on two lines, XP as a percentage and an easier to read quest goal."
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "version": "0.1.42",
       "title": {
