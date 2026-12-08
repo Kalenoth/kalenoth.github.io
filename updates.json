@@ -1,6 +1,71 @@
 {
   "updates": [
     {
+      "date": "2026-12-07",
+      "version": "0.1.47",
+      "title": {
+        "ro": "Reclame cu recompensă",
+        "en": "Rewarded ads"
+      },
+      "items": [
+        {
+          "type": "new",
+          "ro": "Reclame cu recompensă, doar când alegi tu: o reclamă scurtă scade 30 de minute dintr-o construcție (de 3 ori pe zi), te reînvie pe loc cu experiența înapoi (o dată pe zi) sau îți aduce oferta pentru casă. De la VIP 5 primești aceste recompense fără să vezi reclama. La prima reclamă alegi dacă pot fi personalizate; schimbi oricând din Setări → General.",
+          "en": "Rewarded ads, only when you choose: a short ad takes 30 minutes off a building (3 times a day), revives you on the spot with your experience back (once a day) or brings the house offer. From VIP 5 you get these rewards without watching the ad. At the first ad you choose whether they may be personalised; change it any time in Settings → General."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "version": "0.1.44",
+      "title": {
+        "ro": "Construcții cu smaralde",
+        "en": "Buildings and emeralds"
+      },
+      "items": [
+        {
+          "type": "new",
+          "ro": "Construcțiile durează acum mai mult și se pot grăbi cu smaralde: casa de la 1 minut (nivelul 1) până la 24 de ore (nivelul 19), altarul 15 minute, iar Turnul Infinitului se reconstruiește în 2 ore. Butonul „Grăbește” costă 1 smarald la fiecare 10 minute rămase, iar în ultimele 5 minute „Termină acum” e gratuit. Construcțiile merg și fără internet; când ai internet, jocul verifică ora telefonului și te anunță dacă ceasul a fost mutat.",
+          "en": "Buildings now take longer and can be sped up with emeralds: the house from 1 minute (level 1) to 24 hours (level 19), the altar 15 minutes, and the Tower of Infinity is rebuilt in 2 hours. The \"Rush\" button costs 1 emerald for every 10 minutes left, and in the last 5 minutes \"Finish now\" is free. Buildings also run offline; when you are online, the game checks your phone's clock and tells you if it was moved."
+        },
+        {
+          "type": "new",
+          "ro": "Progresul tău se păstrează în contul Google: dacă schimbi telefonul sau reinstalezi jocul, intri cu același cont și îți continui eroul de unde ai rămas. Dacă în cont e alt joc salvat decât pe telefon, alegi tu pe care îl păstrezi.",
+          "en": "Your progress is now kept in your Google account: if you change phones or reinstall the game, sign in with the same account and carry on with your hero where you left off. If the account holds a different saved game than the phone, you choose which one to keep."
+        },
+        {
+          "type": "fix",
+          "ro": "Un joc nou pornea din greșeală cu 99.999 de monede; acum pornește de la zero, cum era gândit.",
+          "en": "A new game started with 99,999 coins by mistake; it now starts from zero, as intended."
+        },
+        {
+          "type": "better",
+          "ro": "Ziua jocului merge după ora reală: recompensa zilnică, cufărul VIP, stocul din Magazin, questurile zilnice, Fântâna norocului și calendarul de Advent se schimbă la miezul nopții reale, chiar dacă ceasul telefonului e mutat. Recompensa zilnică și cufărul VIP se revendică doar cu internet.",
+          "en": "The game day now follows the real time: the daily reward, the VIP chest, the Shop stock, daily quests, the Fountain of Luck and the Advent calendar change at the real midnight, even if the phone's clock was moved. The daily reward and the VIP chest need an internet connection to claim."
+        },
+        {
+          "type": "better",
+          "ro": "Cât ține evenimentul de iarnă, în Valea Verde nu mai zboară fluturi prin zăpadă.",
+          "en": "While the winter event runs, no more butterflies fly through the snow in Green Valley."
+        },
+        {
+          "type": "fix",
+          "ro": "Pe unele telefoane, la pescuit, lacul nu se vedea: în locul apei rămânea un fundal maro, doar cu umbrele peștilor.",
+          "en": "On some phones the lake did not show when fishing: instead of the water there was a brown background with only the fish shadows."
+        },
+        {
+          "type": "better",
+          "ro": "Pagina cu drop-urile unui boss de temniță arată acum și ce lasă pe Greu: rețeta de armă pentru clasa ta, cu șansa ta de acum, și materialul temniței. Pe Normal apar cu „doar pe Greu”.",
+          "en": "A dungeon boss's drop page now also shows what it drops on Hard: the weapon recipe for your class, with your current chance, and the dungeon's material. On Normal they are marked \"only on Hard\"."
+        },
+        {
+          "type": "better",
+          "ro": "Evenimentul de drop dublu e mai generos: pe lângă cantitățile duble, crește de 1,5 ori și șansa de drop pentru iteme, sacii cu armură și rețetele de temniță (până la 30%). Pagina cu drop-urile mobului arată șansele mărite cât ține evenimentul.",
+          "en": "The double drop event is more generous: besides the doubled amounts, the drop chance of items, armour sacks and dungeon recipes (up to 30%) is 1.5 times higher. A mob's drop page shows the raised chances while the event runs."
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "version": "0.1.43",
       "title": {
