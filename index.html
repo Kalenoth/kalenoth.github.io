@@ -32,6 +32,9 @@
   .bar { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
   .bar img { width: 44px; height: 44px; border-radius: 10px; }
   .bar strong { font-size: 22px; color: var(--gold); letter-spacing: .02em; }
+  .online { font-size: 14px; color: #cfe8c8; background: rgba(60, 140, 70, .18); border: 1px solid rgba(90, 180, 100, .45); border-radius: 999px; padding: 3px 11px; white-space: nowrap; }
+  .online::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #5fd36f; margin-right: 7px; vertical-align: 1px; box-shadow: 0 0 6px #5fd36f; }
+  .online.today::before { background: var(--gold); box-shadow: none; }
   .lang { margin-left: auto; display: flex; gap: 4px; }
   button {
     font: inherit;
@@ -147,6 +150,7 @@
     <div class="bar">
       <img src="images/icon.png" alt="">
       <strong>Kalenoth</strong>
+      <span class="online" id="online" hidden></span>
       <div class="lang">
         <button type="button" data-lang="ro">RO</button>
         <button type="button" data-lang="en">EN</button>
@@ -210,7 +214,8 @@
   </main>
   <footer class="legal">
     <a href="privacy.html">Politică de confidențialitate / Privacy</a> ·
-    <a href="delete-account.html">Ștergerea contului / Account deletion</a>
+    <a href="delete-account.html">Ștergerea contului / Account deletion</a> ·
+    <a href="support.html">Suport / Support</a>
   </footer>
 </div>
 <script>
@@ -305,6 +310,7 @@
       node.textContent = t[node.getAttribute("data-t")];
     });
     renderStatus();
+    renderOnline();
     var banner = document.getElementById("banner");
     banner.src = "images/banner_" + lang + ".png";
     banner.alt = t.alt;
@@ -370,6 +376,40 @@
       render();
     };
   });
+
+  // "Heroes online": stats/online.json on the "stats" branch, written every ~10 minutes by .github/workflows/online.yml.
+  // Hidden when it cannot be read or is older than 30 minutes (a stopped counter must not show an old number); with nobody
+  // online it shows those who played today, and with nobody at all, nothing.
+  var ONLINE_URL = "https://raw.githubusercontent.com/Kalenoth/kalenoth.github.io/stats/online.json";
+  var online = null;
+
+  function heroes(n) {
+    if (lang === "en") return n + (n === 1 ? " hero" : " heroes");
+    return n + (n === 1 ? " erou" : n % 100 >= 20 || (n >= 100 && n % 100 === 0) ? " de eroi" : " eroi");
+  }
+
+  function renderOnline() {
+    var node = document.getElementById("online");
+    var fresh = online && Date.now() - Date.parse(online.updatedAt) < 30 * 60000;
+    var show = fresh && (online.online > 0 || online.today > 0);
+    node.hidden = !show;
+    if (!show) return;
+    node.classList.toggle("today", online.online === 0);
+    node.textContent = online.online > 0
+      ? heroes(online.online) + (lang === "en" ? " online now" : " online acum")
+      : heroes(online.today) + (lang === "en" ? " played today" : online.today === 1 ? " a jucat azi" : " au jucat azi");
+  }
+
+  function loadOnline() {
+    fetch(ONLINE_URL + "?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        online = data && typeof data.online === "number" && typeof data.today === "number" && data.updatedAt ? data : null;
+        renderOnline();
+      })
+      .catch(function () { online = null; renderOnline(); });
+  }
+  loadOnline();
+  setInterval(loadOnline, 120000);
 
   function renderStatus() {
     var status = document.getElementById("t-status");
