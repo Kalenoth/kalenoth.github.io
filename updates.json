@@ -1,6 +1,151 @@
 {
   "updates": [
     {
+      "date": "2026-12-16",
+      "version": "0.1.50",
+      "title": {
+        "ro": "Early Access și o lume unită",
+        "en": "Early Access and one united world"
+      },
+      "items": [
+        {
+          "type": "new",
+          "ro": "Kalenoth e în Early Access! La prima pornire vezi un mesaj de bun venit, iar în meniul de start apare insigna „EARLY ACCESS”. Cât ține Early Access, toți jucătorii au buff-ul EA: +10% monede și construcție cu 15% mai rapidă la casă, altar și turn.",
+          "en": "Kalenoth is in Early Access! The first launch shows a welcome message, and the start menu carries an \"EARLY ACCESS\" badge. While Early Access lasts, every player gets the EA buff: +10% coins and 15% faster construction for the house, the altar and the tower."
+        },
+        {
+          "type": "better",
+          "ro": "Pe tablete și pe iPad, paginile jocului (eroul, forja, magazinul, setările) încap acum întregi pe ecran, nu mai sunt tăiate pe margini.",
+          "en": "On tablets and iPad, the game's pages (hero, forge, shop, settings) now fit whole on the screen instead of being cut off at the edges."
+        },
+        {
+          "type": "better",
+          "ro": "Jucătorii noi pornesc acum pe pajiștea plată de lângă tabără, cu fața spre vale, nu pe panta întunecată de la marginea ei. Mistrețul care stătea chiar lângă locul de start a fost mutat mai încolo, în pajiște.",
+          "en": "New players now start on the flat meadow by the camp, facing the valley, instead of on the dark slope at its edge. The boar that stood right next to the starting spot has moved further out into the meadow."
+        },
+        {
+          "type": "better",
+          "ro": "Inventarul își ține itemele una după alta, fără goluri. Sloturile deschise (de la pod, VIP sau magazin) arată ca toate celelalte și urcă înaintea celor încă blocate.",
+          "en": "The inventory keeps your items together, with no gaps. Open slots (from the loft, VIP or the shop) look like all the others and come before the ones still locked."
+        },
+        {
+          "type": "better",
+          "ro": "Pagina de skill-uri: fiecare skill are numele lângă iconiță și un buton separat de creștere a nivelului, cu costul. Apasă pe un skill ca să vezi detaliile: descriere, daune, durată, reîncărcare, zonă și ce aduce nivelul următor. Skill-urile de măiestrie au acum iconițele lor.",
+          "en": "Skills page: every skill shows its name next to the icon and its own level-up button with the cost. Tap a skill to see its details: description, damage, duration, cooldown, area and what the next level brings. The mastery skills now have their own icons."
+        },
+        {
+          "type": "new",
+          "ro": "Măiestria clasei, de la nivelul 25: la altar alegi una din cele două măiestrii ale clasei tale (Războinic: Tank sau Berserker; Mag: Summoner sau Healer; Vânător: Archer sau Assassin). Fiecare aduce un bonus permanent și două skill-uri noi, un buff și o ultimată, cu butoanele lor lângă atac. Questul „Proba măiestriei” te duce la altar. Prima alegere e gratuită.",
+          "en": "Class mastery, from level 25: at the altar you choose one of your class's two masteries (Warrior: Tank or Berserker; Mage: Summoner or Healer; Hunter: Archer or Assassin). Each brings a permanent bonus and two new skills, a buff and an ultimate, with their buttons next to attack. The quest “The Mastery Trial” leads you to the altar. The first choice is free."
+        },
+        {
+          "type": "new",
+          "ro": "Grajdul (nivelul 19 al casei) e deschis: primești calul Murgul, iar alte mount-uri le cumperi cu monede la grajd sau cu smaralde din magazin (Smaragde → Mount-uri). Fiecare mount are nivel, care crește călare și când îl hrănești (caii mănâncă sunătoare din grădina casei), și viteză tot mai mare. Cele mai bune te țin în șa când te lovește un mob: 20%, 40% sau 60% șanse. Lupul sur nu se cumpără: îl primești după ce învingi 1.000 de lupi (progresul îl vezi la grajd). Cât ești călare nu poți folosi skill-urile, iar arma stă ascunsă. Alte mount-uri vin în curând.",
+          "en": "The stable (house level 19) is open: you get Bay the horse, and you buy other mounts with coins at the stable or with emeralds in the shop (Emeralds → Mounts). Every mount has a level, which grows while riding and when you feed it (horses eat St John's wort from the house garden), and ever more speed. The best ones keep you in the saddle when a mob hits you: a 20%, 40% or 60% chance. The Grey Wolf can't be bought: you earn it by defeating 1,000 wolves (see your progress at the stable). While riding you cannot use skills and your weapon is put away. More mounts are coming soon."
+        },
+        {
+          "type": "new",
+          "ro": "Lupii din Valea Verde și din Turnul Infinitului au un model nou, mai detaliat, cu blană adevărată și animații noi de mers, alergat, atac și cădere.",
+          "en": "The wolves of Green Valley and the Tower of Infinity have a new, more detailed model with real-looking fur and new walking, running, attack and death animations."
+        },
+        {
+          "type": "new",
+          "ro": "Ursul, boss-ul din Valea Verde, are un model nou, mai mare și mai detaliat, cu animații noi: stă la pândă, merge, aleargă, lovește cu laba și cade. Îl întâlnești la fel și în Turnul Infinitului.",
+          "en": "The Bear, the Green Valley boss, has a new, bigger and more detailed model with new animations: it lurks, walks, runs, swipes with its paw and falls. You meet it the same way in the Tower of Infinity."
+        },
+        {
+          "type": "fix",
+          "ro": "Pagina eroului arată viteza ta reală, cu bonusurile de la echipament, abilități și poțiuni, nu doar viteza de bază.",
+          "en": "The hero page shows your real speed, with the bonuses from gear, skills and potions, not just the base speed."
+        },
+        {
+          "type": "new",
+          "ro": "O singură lume: Valea Verde, Munții Cenușii și Podișul Valdoriei sunt acum legate între ele, fără porți și fără încărcări. Mergi pe jos sau călare oriunde. O hartă nouă e învăluită în ceață magică până învingi bossul capitolului dinainte și ridici arcul de rune de pe drum. Dacă ai trecut deja de o poartă, arcul ei te așteaptă construit.",
+          "en": "One world: Green Valley, the Ashen Mountains and the Valdoria Plateau are now joined, with no gates and no loading. Walk or ride anywhere. A new map is wrapped in magic fog until you beat the previous chapter's boss and raise the rune arch on the road. If you already went through a gate, its arch is waiting for you, built."
+        },
+        {
+          "type": "new",
+          "ro": "Marginile lumii arată mai firesc: din câmpie urci întâi pe dealuri, apoi pe poalele munților, în loc de un zid de piatră drept.",
+          "en": "The edges of the world look more natural: from the plain you first climb hills, then the foothills, instead of a straight stone wall."
+        },
+        {
+          "type": "new",
+          "ro": "Butonul de atac poate fi ținut apăsat: lovești, tai sau minezi la nesfârșit cât ții degetul pe el, fără să mai apeși de fiecare dată.",
+          "en": "The attack button can be held down: you keep striking, chopping or mining while your finger stays on it, no more tapping every time."
+        },
+        {
+          "type": "new",
+          "ro": "Mobii au acum nivel: un medalion lângă bara de viață arată nivelul, colorat după cât de greu e față de tine (gri, verde, auriu, portocaliu, roșu). Boșii au coroană, numele auriu și eticheta BOSS. Numele unui mob obișnuit apare cât te lupți cu el, iar cifrele vieții rămân în bara de sus.",
+          "en": "Mobs now have a level: a medallion next to the health bar shows it, coloured by how hard the mob is for you (grey, green, gold, orange, red). Bosses wear a crown, with their name in gold and a BOSS tag. A regular mob's name shows while you fight it, and the health numbers stay in the bar at the top."
+        },
+        {
+          "type": "new",
+          "ro": "Mai multă viață în lume: lupi, mistreți și un tigru nou în Valea Verde și pe dealurile spre Munți și spre mlaștină, noduri noi de cupru, piatră și fier și copaci noi la poalele văii.",
+          "en": "More life in the world: new wolves, boars and a tiger in Green Valley and on the hills toward the Mountains and the swamp, new copper, stone and iron nodes, and new trees at the foot of the valley."
+        },
+        {
+          "type": "new",
+          "ro": "Poșta: o cutie poștală lângă casă (și un plic pe ecran când ai scrisori) aduce vești și cadouri de la noi. Casa de nivel 15 primește o cutie nouă: păstrează 30 de scrisori în loc de 10 și îți dă 7 zile în plus ca să iei cadourile.",
+          "en": "The mail: a mailbox by the house (and an envelope on screen when you have letters) brings news and gifts from us. House level 15 gets a new mailbox: it keeps 30 letters instead of 10 and gives you 7 extra days to take the gifts."
+        },
+        {
+          "type": "fix",
+          "ro": "Questul „Leacul pădurii” nu te mai ține pe loc: grădina casei pornește cu 2 flori de leac, cât pentru prima poțiune, iar săgeata questului te duce la grădină când îți lipsesc florile (și la mină când îți lipsește minereul pentru lingouri).",
+          "en": "The quest \"The forest's remedy\" no longer holds you up: the house garden starts with 2 healing herbs, enough for the first potion, and the quest arrow leads you to the garden when you lack herbs (and to the ore when you lack it for ingots)."
+        },
+        {
+          "type": "better",
+          "ro": "Opțiunea „God mode” a fost scoasă din Setări.",
+          "en": "The \"God mode\" option has been removed from Settings."
+        },
+        {
+          "type": "better",
+          "ro": "Lupii și mistreții din Valea Verde lovesc mai încet, ca primele niveluri să fie mai prietenoase.",
+          "en": "The wolves and boars of Green Valley hit softer, so the first levels are friendlier."
+        },
+        {
+          "type": "fix",
+          "ro": "Mobii nu mai trec prin debarcaderul de lângă lac după ce casa crește un nivel.",
+          "en": "Mobs no longer walk through the lake dock after the house goes up a level."
+        },
+        {
+          "type": "new",
+          "ro": "Un al doilea sat de goblini în Munții Cenușii, la sud-est de satul vechi, acolo unde erau stâncile risipite: alt clan, cu acoperișuri întunecate, steaguri albastre, un cerc de totemuri și platforma căpeteniei, păzit de goblini.",
+          "en": "A second goblin village in the Ashen Mountains, south-east of the old one, where the scattered crags used to be: another clan, with dark roofs, blue banners, a ring of totems and the chieftain's platform, guarded by goblins."
+        },
+        {
+          "type": "new",
+          "ro": "Pachetul de început (pagina Oferte, după ce îți alegi clasa) costă acum 0,99 €: materialele casei până la nivelul 5, monede și arma epică de cupru a clasei tale.",
+          "en": "The starter pack (Offers page, after you choose your class) now costs €0.99: the house materials up to level 5, coins and the epic copper weapon of your class."
+        },
+        {
+          "type": "fix",
+          "ro": "Vântul nu se mai aude de trei ori mai tare: fiecare ținut are acum ambientul lui (vânt ușor și păsări în vale, vânt rece fără păsări în Munții Cenușii, vânt și păsări rare pe Podișul Valdoriei), care se schimbă lin la trecerea dintre ele.",
+          "en": "The wind is no longer three times too loud: each land now has its own ambience (a soft wind and birds in the valley, a cold wind without birds in the Ashen Mountains, wind and rare birds on the Valdoria Plateau), blending smoothly as you cross between them."
+        },
+        {
+          "type": "fix",
+          "ro": "Harta: brazii fără nume de pe dealurile dintre zone au fost înlocuiți cu brazi obișnuiți, care cad când îi tai și dau lemn de brad. Copacii dublați și pietrele puse una peste alta pe malul lacului au dispărut. Ursul, un lup, un mistreț și un tigru au fost mutați mai departe de locurile de pescuit, de Turnul Infinitului, de poarta arenei și de drumul spre nord. Pereții de stâncă ascuțiți de la colțurile lumii au fost netezite.",
+          "en": "Map: the nameless firs on the hills between zones were replaced with normal firs, which fall when you chop them and give fir wood. The doubled trees and the stones stacked on each other on the lake shore are gone. The bear, a wolf, a boar and a tiger were moved away from the fishing spots, the Tower of Infinity, the arena gate and the road north. The sharp rock walls at the corners of the world were smoothed."
+        },
+        {
+          "type": "better",
+          "ro": "Munții Cenușii au mai mult fier și piatră, la intrarea în munți te așteaptă întâi goblini mai slabi, iar colțul de sud-est al Podișului are acum golemi, aur și marmură.",
+          "en": "The Ashen Mountains have more iron and stone, weaker goblins now wait first at the mountain entrance, and the south-east corner of the Plateau now has golems, gold and marble."
+        },
+        {
+          "type": "fix",
+          "ro": "Pe Podișul Valdoriei nu mai poți trece prin stâncile mari din jurul orașului.",
+          "en": "On the Valdoria Plateau you can no longer walk through the big rocks around the city."
+        },
+        {
+          "type": "better",
+          "ro": "Butonul de mount are icoane noi: un cap de cal când urci în șa și o cizmă care iese din scară când cobori.",
+          "en": "The mount button has new icons: a horse head to get in the saddle and a boot leaving the stirrup to get down."
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "version": "0.1.47",
       "title": {
