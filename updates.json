@@ -1,6 +1,76 @@
 {
   "updates": [
     {
+      "date": "2026-12-20",
+      "version": "0.1.51",
+      "title": {
+        "ro": "Chat între jucători",
+        "en": "Player chat"
+      },
+      "items": [
+        {
+          "type": "new",
+          "ro": "Chat global: fereastra de chat de jos, de pe ecran, arată ultimele mesaje, iar o atingere deschide conversația cu ceilalți jucători. Poți scrie de la nivelul 5. Atinge un mesaj ca să-l raportezi sau să blochezi jucătorul.",
+          "en": "Global chat: the chat window at the bottom of the screen shows the latest messages, and a tap opens the conversation with other players. You can write from level 5. Tap a message to report it or block the player."
+        },
+        {
+          "type": "new",
+          "ro": "Drop +50%: privești o reclamă scurtă și, timp de 10 minute, mobii, copacii și pietrele îți dau cu 50% mai multe iteme. De 3 ori pe zi, din butonul de pe ecran sau din Magazin.",
+          "en": "+50% Drops: watch a short ad and, for 10 minutes, mobs, trees and rocks give you 50% more items. 3 times a day, from the button on the screen or from the Shop."
+        },
+        {
+          "type": "new",
+          "ro": "Recompense cu reclamă, dacă vrei: dublezi recompensa zilnică de logare (în afară de sacul din ziua 7), scurtezi antrenamentul la poligon cu 30 de minute, de 3 ori pe zi, și primești încă o carte pe zi la Fântâna norocului.",
+          "en": "Optional ad rewards: double the daily login reward (except the day 7 sack), shorten a training at the training ground by 30 minutes, 3 times a day, and get one more card a day at the Luck Fountain."
+        },
+        {
+          "type": "new",
+          "ro": "Fereastră nouă la poligon: îți vezi eroul antrenându-se, cu timpul rămas și punctele pe care le primești la final.",
+          "en": "New training ground window: watch your hero train, with the time left and the points you get at the end."
+        },
+        {
+          "type": "new",
+          "ro": "Mount nou: Renul lui Moș Crăciun, un mount legendar cu șa roșie și clopoței. Îl primești din calendarul de Advent, pe 24 decembrie, în locul sacului albastru.",
+          "en": "New mount: Santa's Reindeer, a legendary mount with a red saddle and bells. You get it from the Advent calendar on 24 December, in place of the blue sack."
+        },
+        {
+          "type": "new",
+          "ro": "Mount nou la grajd: Mistrețul, un mount de bază cu colți mari și șa de piele, pentru 3.000 de monede.",
+          "en": "New mount at the stable: the Boar, a basic mount with big tusks and a leather saddle, for 3,000 coins."
+        },
+        {
+          "type": "new",
+          "ro": "Mount nou la grajd: Cerbul de argint, un mount mediu cu blană argintie și coarne cu vârfuri albăstrui, pentru 8.000 de monede.",
+          "en": "New mount at the stable: the Silver Stag, a medium mount with silver fur and blue-tipped antlers, for 8,000 coins."
+        },
+        {
+          "type": "fix",
+          "ro": "Arcașii jefuitori și Sarvan merg acum cu spatele când se îndepărtează de tine, nu mai alunecă înapoi cu animația de mers înainte.",
+          "en": "Raider archers and Sarvan now walk backwards when they back away from you, instead of sliding back with the forward walk animation."
+        },
+        {
+          "type": "better",
+          "ro": "Sarvan arată altfel: vistiernicul blestemat de aur, cu un braț de aur crăpat, coroana soarelui spart și sceptrul lui în mână. Are animații noi, inclusiv când cheamă golemii.",
+          "en": "Sarvan has a new look: the treasurer cursed by gold, with a cracked golden arm, the crown of the broken sun and his sceptre in hand. He has new animations, including when he summons golems."
+        },
+        {
+          "type": "fix",
+          "ro": "Ruinele Arcului Munților și Arcului Podișului stau acum pe drum, sub butonul de reconstrucție; înainte erau departe, într-o parte.",
+          "en": "The ruins of the Mountain Arch and the Plateau Arch now stand on the road, under the rebuild button; before, they were far off to the side."
+        },
+        {
+          "type": "new",
+          "ro": "Butoane noi în Setări, în tabul „Joc”: Facebook și Discord, ca să ajungi direct la pagina jocului și la comunitate. Setările se deschid acum pe „Joc”.",
+          "en": "New buttons in Settings, on the \"Game\" tab: Facebook and Discord, which take you straight to the game's page and the community. Settings now open on \"Game\"."
+        },
+        {
+          "type": "better",
+          "ro": "Resursele nu se mai cumpără pe monede: secțiunea „Resurse” a fost scoasă din Magazin. Le aduni din lume, iar cele cumpărate până acum îți rămân.",
+          "en": "Resources are no longer sold for coins: the \"Resources\" section has been removed from the Shop. You gather them in the world, and the ones you already bought stay yours."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "version": "0.1.50",
       "title": {
