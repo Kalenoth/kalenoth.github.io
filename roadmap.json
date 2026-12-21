@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-21",
   "stages": [
     {
       "title": { "ro": "Acum în lucru", "en": "In progress" },
       "items": [
         {
-          "ro": "Evenimentul de Crăciun, între 1 decembrie și 6 ianuarie: Calendarul de Advent, fulgi de nea, Târgul de iarnă și costumul de Crăciun.",
-          "en": "The Christmas event, from 1 December to 6 January: the Advent Calendar, snowflakes, the Winter Fair and the Christmas outfit."
+          "ro": "Kalenoth pe iPhone și iPad, în App Store.",
+          "en": "Kalenoth on iPhone and iPad, in the App Store."
         },
         {
-          "ro": "Capitolul 3, actul 3: Bolta Comorii, o hartă subterană nouă, cu Paznicul Comorii și vistiernicul Sarvan.",
-          "en": "Chapter 3, act 3: the Treasure Vault, a new underground map, with the Treasure Guardian and the treasurer Sarvan."
+          "ro": "Muzică și sunete noi: Podișul Valdoriei, Bolta Comorii, luptele cu bossii și ambientul hărților.",
+          "en": "New music and sounds: the Valdoria Plateau, the Treasure Vault, boss fights and the ambience of the maps."
         },
         {
-          "ro": "Arme și scut din aur (tier 4) și casa până la nivelul 15.",
-          "en": "Gold weapons and shield (tier 4) and the house up to level 15."
+          "ro": "Echilibrarea luptelor și a progresului, după o parcurgere completă a jocului.",
+          "en": "Balancing fights and progress, after a full playthrough of the game."
         },
         {
-          "ro": "Măiestriile claselor la nivelul 25: Tank sau Berserker, Elementalist sau Summoner, Arcaș sau Asasin.",
-          "en": "Class masteries at level 25: Tank or Berserker, Elementalist or Summoner, Archer or Assassin."
+          "ro": "Restul cosmeticelor VIP: urmă, aură și ținută.",
+          "en": "The rest of the VIP cosmetics: trail, aura and outfit."
         }
       ]
     },
@@ -30,20 +30,49 @@
           "en": "Tower of Infinity, part two: floors with special effects, Tower Essence with its own merchant, and a leaderboard."
         },
         {
-          "ro": "Dificultatea Greu pentru dungeon-uri, deblocată după bossul învins pe Normal, cu recompense mai bune.",
-          "en": "Hard difficulty for dungeons, unlocked after beating the boss on Normal, with better rewards."
+          "ro": "Skill-uri noi pentru clase la nivelurile 35 și 50.",
+          "en": "New class skills at levels 35 and 50."
+        }
+      ]
+    },
+    {
+      "title": { "ro": "Gata de curând", "en": "Recently done" },
+      "items": [
+        {
+          "ro": "Chat între jucători, de la nivelul 5, cu raportare și blocare.",
+          "en": "Player chat, from level 5, with report and block."
         },
         {
-          "ro": "Realizări (achievements) cu recompense.",
-          "en": "Achievements with rewards."
+          "ro": "O singură lume unită: Valea Verde, Munții Cenușii și Podișul Valdoriei, fără încărcări.",
+          "en": "One united world: the Green Valley, the Ashen Mountains and the Valdoria Plateau, with no loading screens."
         },
         {
-          "ro": "Mâncare cu bonusuri temporare.",
-          "en": "Food with temporary bonuses."
+          "ro": "Evenimentul de Crăciun: Calendarul de Advent, fulgi de nea, Târgul de iarnă și costumul de Crăciun.",
+          "en": "The Christmas event: the Advent Calendar, snowflakes, the Winter Fair and the Christmas outfit."
         },
         {
-          "ro": "Cosmetice VIP: urmă, nume colorat, ramă, aură și ținută.",
-          "en": "VIP cosmetics: trail, coloured name, frame, aura and outfit."
+          "ro": "Capitolul 3, actul 3: Bolta Comorii, cu Paznicul Comorii și vistiernicul Sarvan.",
+          "en": "Chapter 3, act 3: the Treasure Vault, with the Treasure Guardian and the treasurer Sarvan."
+        },
+        {
+          "ro": "Arme și scut din aur (tier 4) și casa până la nivelul 15.",
+          "en": "Gold weapons and shield (tier 4) and the house up to level 15."
+        },
+        {
+          "ro": "Măiestriile claselor la nivelul 25: Tank sau Berserker, Summoner sau Healer, Arcaș sau Asasin.",
+          "en": "Class masteries at level 25: Tank or Berserker, Summoner or Healer, Archer or Assassin."
+        },
+        {
+          "ro": "Temnițe pe Greu, cu rețete de arme de la bossi.",
+          "en": "Hard dungeons, with weapon recipes from the bosses."
+        },
+        {
+          "ro": "Realizări cu recompense, mâncare cu bonusuri temporare și pescuit.",
+          "en": "Achievements with rewards, food with temporary bonuses, and fishing."
+        },
+        {
+          "ro": "Mount-uri: grajdul casei, Mistrețul, Cerbul de argint și Renul lui Moș Crăciun.",
+          "en": "Mounts: the house stable, the Boar, the Silver Stag and Santa's Reindeer."
         }
       ]
     }
