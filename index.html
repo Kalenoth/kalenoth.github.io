@@ -94,46 +94,11 @@
   .nav a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
   .nav a[aria-current="page"] { background: var(--gold); border-color: var(--gold); color: #2a2010; }
   .nav { flex-wrap: wrap; }
-  .nav a.discord { gap: 8px; margin-left: auto; background: #5865f2; border-color: #5865f2; color: #fff; font-weight: bold; }
+  .nav a.discord { gap: 8px; background: #5865f2; border-color: #5865f2; color: #fff; font-weight: bold; }
   .nav a.discord:hover { background: #4752c4; border-color: #4752c4; }
-  @media (max-width: 520px) { .nav a.discord { margin-left: 0; } }
-  .field { margin-bottom: 16px; }
-  .field label { display: block; font-weight: bold; margin-bottom: 4px; }
-  .field input, .field select {
-    width: 100%;
-    min-height: 44px;
-    padding: 8px 10px;
-    font: inherit;
-    color: var(--ink);
-    background: #fbf5e6;
-    border: 1px solid #9c8a64;
-    border-radius: 6px;
-  }
-  .consent { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 16px; }
-  .consent input { width: 22px; height: 22px; flex: none; margin: 3px 0 0; }
-  .trap { position: absolute; left: -9999px; }
-  .submit { background: var(--ink); border-color: var(--ink); color: var(--paper); font-size: 17px; min-height: 46px; padding: 8px 24px; }
-  .submit:hover { border-color: var(--ink); background: #4a3b27; }
-  .submit:focus-visible { outline-color: var(--ink); }
-  .submit:disabled { opacity: .6; cursor: default; }
-  .note { font-size: 15px; color: var(--ink-soft); margin: 16px 0 0; }
-  .note a, .status a { color: inherit; }
-  .install {
-    display: inline-flex;
-    align-items: center;
-    min-height: 46px;
-    margin: 4px 8px 0 0;
-    padding: 8px 24px;
-    background: var(--ink);
-    color: var(--paper);
-    border-radius: 6px;
-    text-decoration: none;
-  }
-  .install:hover { background: #4a3b27; }
-  .install:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-  .status { margin: 16px 0 0; font-weight: bold; }
-  .status.error { color: var(--fix); }
-  .status.ok { color: var(--new); }
+  .nav a.play { gap: 8px; margin-left: auto; background: var(--new); border-color: var(--new); color: #fff; font-weight: bold; }
+  .nav a.play:hover { background: #2d5a33; border-color: #2d5a33; }
+  @media (max-width: 520px) { .nav a.play { margin-left: 0; } }
   .legal { margin-top: 32px; font-size: 15px; color: var(--muted-on-bg); text-align: center; }
   .legal a { color: inherit; }
   @media (max-width: 520px) {
@@ -160,7 +125,10 @@
     <nav class="nav">
       <a href="#" id="nav-updates" data-t="navUpdates"></a>
       <a href="#roadmap" id="nav-roadmap" data-t="navRoadmap"></a>
-      <a href="#tester" id="nav-tester" data-t="navTester"></a>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.sergiu.kalenoth" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M5 3v18l16-9z"/></svg>
+        <span data-t="navPlay"></span>
+      </a>
       <a class="discord" href="https://discord.gg/fKjvwcMt6H" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.7.1 18.2a19.9 19.9 0 0 0 6 3l1.3-2.1c-.7-.3-1.4-.6-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.8-3.6-13.8ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg>
         <span data-t="navDiscord"></span>
@@ -174,44 +142,6 @@
     <main id="log"></main>
   </div>
   <main id="view-roadmap" hidden></main>
-  <main id="view-tester" hidden>
-    <article>
-      <form id="tester-form">
-        <div class="field">
-          <label for="t-email" data-t="email"></label>
-          <input id="t-email" type="email" autocomplete="email" maxlength="200" required>
-        </div>
-        <div class="field">
-          <label for="t-phone" data-t="phone"></label>
-          <input id="t-phone" type="text" maxlength="100" required>
-        </div>
-        <div class="field">
-          <label for="t-language" data-t="language"></label>
-          <select id="t-language" required>
-            <option value="Romana">Română</option>
-            <option value="Engleza">English</option>
-          </select>
-        </div>
-        <div class="trap" aria-hidden="true">
-          <label for="t-website">Website</label>
-          <input id="t-website" type="text" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="consent">
-          <input id="t-consent" type="checkbox" required>
-          <label for="t-consent" data-t="consent"></label>
-        </div>
-        <button class="submit" id="t-submit" type="submit" data-t="send"></button>
-        <p class="status" id="t-status" role="status" hidden></p>
-      </form>
-      <p class="note"><span data-t="privacy"></span> <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a></p>
-    </article>
-    <article>
-      <h2 data-t="installTitle"></h2>
-      <p data-t="installText"></p>
-      <a class="install" href="https://play.google.com/apps/testing/com.sergiu.kalenoth" target="_blank" rel="noopener" data-t="joinButton"></a>
-      <a class="install" href="https://play.google.com/store/apps/details?id=com.sergiu.kalenoth" target="_blank" rel="noopener" data-t="installButton"></a>
-    </article>
-  </main>
   <footer class="legal">
     <a href="privacy.html">Politică de confidențialitate / Privacy</a> ·
     <a href="delete-account.html">Ștergerea contului / Account deletion</a> ·
@@ -223,34 +153,16 @@
     ro: {
       page: "Kalenoth – Noutăți", title: "Noutăți", lead: "Tot ce s-a schimbat în joc, de la cea mai nouă actualizare.",
       all: "Toate", "new": "Nou", better: "Îmbunătățit", fix: "Reparat", version: "versiunea", empty: "Nimic de afișat aici.", alt: "Kalenoth, joc RPG pentru telefon",
-      navUpdates: "Noutăți", navTester: "Devino tester", navRoadmap: "Planuri", roadmapPage: "Kalenoth – Planuri", roadmapTitle: "Ce pregătim",
-      roadmapLead: "Ce urmează în actualizările următoare. Planurile se pot schimba; ideile voastre sunt binevenite pe Discord.", roadmapUpdated: "Actualizat la", navDiscord: "Intră pe Discord", testerPage: "Kalenoth – Devino tester", testerTitle: "Devino tester",
-      testerLead: "Testul este închis, pe bază de invitație. Completarea formularului nu garantează un loc. Dacă ești acceptat, primești pe e-mail linkul de instalare.",
-      email: "Adresa Gmail folosită în Play Store", phone: "Modelul telefonului", language: "Limba preferată",
-      consent: "Sunt de acord ca adresa mea să fie folosită pentru acest test.", send: "Trimite", sending: "Se trimite…",
-      sent: "Mulțumim! Dacă ești acceptat, primești un e-mail cu linkul de instalare.",
-      failed: "Nu am putut trimite formularul. Verifică internetul și încearcă din nou.",
-      privacy: "Folosim datele doar pentru organizarea testului și le ștergem după încheierea acestuia. Pentru ștergere mai devreme, scrie la",
-      installTitle: "Ai fost acceptat?", installText: "Linkurile funcționează doar pentru testerii invitați, conectați cu adresa trimisă în formular. Mai întâi apasă „Devino tester” pe pagina Google, apoi instalează jocul.", joinButton: "1. Devino tester", installButton: "2. Instalează din Google Play"
+      navUpdates: "Noutăți", navPlay: "Instalează din Google Play", navRoadmap: "Planuri", roadmapPage: "Kalenoth – Planuri", roadmapTitle: "Ce pregătim",
+      roadmapLead: "Ce urmează în actualizările următoare. Planurile se pot schimba; ideile voastre sunt binevenite pe Discord.", roadmapUpdated: "Actualizat la", navDiscord: "Intră pe Discord"
     },
     en: {
       page: "Kalenoth – Updates", title: "Updates", lead: "Everything that changed in the game, newest first.",
       all: "All", "new": "New", better: "Improved", fix: "Fixed", version: "version", empty: "Nothing to show here.", alt: "Kalenoth, an RPG for phones",
-      navUpdates: "Updates", navTester: "Become a tester", navRoadmap: "Road map", roadmapPage: "Kalenoth – Road map", roadmapTitle: "What we are working on",
-      roadmapLead: "What is coming in the next updates. Plans may change; your ideas are welcome on Discord.", roadmapUpdated: "Updated on", navDiscord: "Join Discord", testerPage: "Kalenoth – Become a tester", testerTitle: "Become a tester",
-      testerLead: "The test is closed and invitation-only. Submitting this form does not guarantee a place. If you are accepted, you will receive the install link by email.",
-      email: "Gmail address used on Play Store", phone: "Phone model", language: "Preferred language",
-      consent: "I agree to my address being used for this test.", send: "Send", sending: "Sending…",
-      sent: "Thank you! If you are accepted, you will receive an email with the install link.",
-      failed: "The form could not be sent. Check your connection and try again.",
-      privacy: "We use this data only to run the test and delete it when the test ends. To have it deleted sooner, write to",
-      installTitle: "Have you been accepted?", installText: "The links work only for invited testers, signed in with the address sent in the form. First tap “Become a tester” on the Google page, then install the game.", joinButton: "1. Become a tester", installButton: "2. Install from Google Play"
+      navUpdates: "Updates", navPlay: "Get it on Google Play", navRoadmap: "Road map", roadmapPage: "Kalenoth – Road map", roadmapTitle: "What we are working on",
+      roadmapLead: "What is coming in the next updates. Plans may change; your ideas are welcome on Discord.", roadmapUpdated: "Updated on", navDiscord: "Join Discord"
     }
   };
-  // Answers go to the Google Form behind the page; the entry ids come from that form.
-  var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSedvwPqaAdnxoCcv8z-BupDbZDQs0aPuJ-N9VBoT8dD9r0zBg/formResponse";
-  var FORM_CONSENT = "Sunt de acord ca adresa mea să fie folosită pentru acest test. / I agree to my address being used for this test.";
-  var statusKey = null;
   // The same file the game downloads for its "Noutăți" page.
   var updates = [];
   var roadmap = null;
@@ -295,13 +207,13 @@
 
   function render() {
     var t = TEXT[lang];
-    var view = location.hash === "#tester" ? "tester" : location.hash === "#roadmap" ? "roadmap" : "updates";
+    var view = location.hash === "#roadmap" ? "roadmap" : "updates";
     var key = view === "updates" ? "" : view;
     document.documentElement.lang = lang;
     document.title = key ? t[key + "Page"] : t.page;
     document.getElementById("title").textContent = key ? t[key + "Title"] : t.title;
     document.getElementById("lead").textContent = key ? t[key + "Lead"] : t.lead;
-    ["updates", "roadmap", "tester"].forEach(function (v) {
+    ["updates", "roadmap"].forEach(function (v) {
       document.getElementById("view-" + v).hidden = v !== view;
       document.getElementById("nav-" + v).toggleAttribute("aria-current", false);
     });
@@ -309,7 +221,6 @@
     document.querySelectorAll("[data-t]").forEach(function (node) {
       node.textContent = t[node.getAttribute("data-t")];
     });
-    renderStatus();
     renderOnline();
     var banner = document.getElementById("banner");
     banner.src = "images/banner_" + lang + ".png";
@@ -372,7 +283,6 @@
     b.onclick = function () {
       lang = b.getAttribute("data-lang");
       try { localStorage.setItem("kalenoth-lang", lang); } catch (e) {}
-      document.getElementById("t-language").value = lang === "ro" ? "Romana" : "Engleza";
       render();
     };
   });
@@ -411,45 +321,6 @@
   loadOnline();
   setInterval(loadOnline, 120000);
 
-  function renderStatus() {
-    var status = document.getElementById("t-status");
-    status.hidden = !statusKey;
-    status.className = "status " + (statusKey === "sent" ? "ok" : "error");
-    status.textContent = statusKey ? TEXT[lang][statusKey] : "";
-  }
-
-  document.getElementById("tester-form").onsubmit = function (event) {
-    event.preventDefault();
-    var form = event.target;
-    var button = document.getElementById("t-submit");
-    function done(key) {
-      statusKey = key;
-      button.disabled = false;
-      button.textContent = TEXT[lang].send;
-      if (key === "sent") form.reset();
-      document.getElementById("t-language").value = lang === "ro" ? "Romana" : "Engleza";
-      renderStatus();
-    }
-    // Bots fill the hidden field: they see the usual message and nothing is sent.
-    if (document.getElementById("t-website").value) { done("sent"); return; }
-
-    var body = new URLSearchParams();
-    body.append("entry.1663942067", document.getElementById("t-email").value.trim());
-    body.append("entry.1029943765", document.getElementById("t-phone").value.trim());
-    body.append("entry.1594879448", document.getElementById("t-language").value);
-    body.append("entry.1222540456", FORM_CONSENT);
-
-    statusKey = null;
-    renderStatus();
-    button.disabled = true;
-    button.textContent = TEXT[lang].sending;
-    // Google sends no readable reply to other sites, so only a network failure can be detected here.
-    fetch(FORM_URL, { method: "POST", mode: "no-cors", body: body })
-      .then(function () { done("sent"); })
-      .catch(function () { done("failed"); });
-  };
-
-  document.getElementById("t-language").value = lang === "ro" ? "Romana" : "Engleza";
   window.addEventListener("hashchange", render);
   render();
   function load(file) {
