@@ -21,31 +21,33 @@
   <!-- Source text: PlayStore/privacy_policy_ro_en.md. Keep both in sync. -->
   <article lang="ro" data-lang="ro">
     <h1>Politică de confidențialitate</h1>
-    <p class="meta">Ultima actualizare: 07.12.2026<br>
+    <p class="meta">Ultima actualizare: 22.12.2026<br>
       Dezvoltator: <b>Sergiu Oprea</b> · Aplicație: <b>Kalenoth</b> (<code>com.sergiu.kalenoth</code>)<br>
       Contact: <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a></p>
 
     <h2>Pe scurt</h2>
-    <p>Kalenoth are un <b>cont de joc</b> (ca oaspete sau cu Google), necesar pentru numele eroului și pentru ideile și voturile din evenimente. Nu colectăm locație, contacte, fotografii sau alte date personale. Jocul trimite și <b>statistici anonime de utilizare și rapoarte de erori</b> prin Google Firebase, ca să îl putem îmbunătăți. Le poți opri oricând din <b>Setări → Statistici anonime</b>. Îți poți șterge contul oricând din <b>Setări → Cont → Șterge contul</b>.</p>
+    <p>Kalenoth are un <b>cont de joc</b> (ca oaspete; pe Android și cu Google), necesar pentru numele eroului, pentru chat, clasamente, arena PvP și pentru ideile și voturile din evenimente. Nu colectăm locație, contacte, fotografii sau alte date personale. Jocul trimite și <b>statistici anonime de utilizare și rapoarte de erori</b> prin Google Firebase, ca să îl putem îmbunătăți. Le poți opri oricând din <b>Setări → Statistici anonime</b>. Îți poți șterge contul oricând din <b>Setări → Cont → Șterge contul</b>.</p>
 
     <h2>Contul de joc</h2>
     <ul>
       <li><b>Ca oaspete:</b> creăm un cont anonim (un identificator generat de Firebase Authentication) și un profil cu <b>numele eroului</b> ales de tine (3–16 caractere, fără date personale reale, te rugăm). Nu cerem e-mail.</li>
-      <li><b>Cu Google:</b> dacă alegi „Continuă cu Google” sau „Leagă Google”, Firebase Authentication primește de la Google un identificator al contului și, în unele cazuri, adresa de e-mail asociată. Noi nu folosim e-mailul în joc și nu îl afișăm altor jucători.</li>
-      <li><b>Ce vede restul jucătorilor:</b> numele eroului, urmat de un număr scurt (de exemplu „Ana #1234”), pe <b>ideile pe care le trimiți</b> în evenimente. Ideile și voturile (like / dislike) sunt vizibile tuturor jucătorilor.</li>
-      <li><b>Ce stocăm pe serverele noastre (Firebase / Google):</b> identificatorul contului, numele eroului, tipul contului (oaspete sau Google), data creării și a ultimei activități, dacă contul e blocat, ideile trimise, voturile și rapoartele tale.</li>
-      <li><b>Conținut al jucătorilor și moderare:</b> ideile pot fi raportate de alți jucători din joc; ideile raportate de mai multe ori sunt ascunse automat, iar noi putem ascunde sau șterge idei și bloca sau șterge conturi care încalcă regulile (insulte, spam, date personale).</li>
+      <li><b>Cu Google (doar în versiunea Android):</b> dacă alegi „Continuă cu Google” sau „Leagă Google”, Firebase Authentication primește de la Google un identificator al contului și, în unele cazuri, adresa de e-mail asociată. Noi nu folosim e-mailul în joc și nu îl afișăm altor jucători.</li>
+      <li><b>Ce vede restul jucătorilor:</b> numele eroului, urmat de un număr scurt (de exemplu „Ana #1234”), pe <b>ideile pe care le trimiți</b> în evenimente și pe <b>mesajele din chat</b>. Ideile, voturile (like / dislike) și mesajele din chat (cu nivelul și clasa eroului) sunt vizibile tuturor jucătorilor. În <b>clasamente</b> (evenimente, pescuit, arena PvP) apar numele eroului și scorul, iar în <b>arena PvP</b> alți jucători luptă cu o copie a eroului tău (nivel, clasă, echipament, statistici).</li>
+      <li><b>Chat:</b> poți scrie de la nivelul 5 al eroului. Jocul arată doar ultimele 50 de mesaje, iar noi ștergem regulat de pe server mesajele mai vechi de <b>7 zile</b>. Nu scrie date personale în chat.</li>
+      <li><b>Ce stocăm pe serverele noastre (Firebase / Google):</b> identificatorul contului, numele eroului, tipul contului (oaspete sau Google), data creării și a ultimei activități, dacă contul e blocat, ideile trimise, voturile, mesajele din chat (până sunt șterse, de regulă după 7 zile), rapoartele tale, scorurile din clasamente și copia eroului pentru arena PvP.</li>
+      <li><b>Conținut al jucătorilor și moderare:</b> ideile și mesajele din chat pot fi raportate de alți jucători din joc, iar orice jucător poate fi blocat în chat (blocarea se păstrează pe telefonul tău); un raport trimite mesajul, autorul și numele lui la noi, pentru verificare; ideile raportate de mai multe ori sunt ascunse automat, iar noi putem ascunde sau șterge idei și bloca sau șterge conturi care încalcă regulile (insulte, spam, date personale).</li>
       <li><b>Ștergerea contului:</b> din joc, <b>Setări → Cont → Șterge contul</b> șterge profilul și contul de autentificare. Poți cere ștergerea și ideilor tale, sau ștergerea contului fără să ai jocul instalat, scriind la <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a> cu numele eroului, sau prin <a href="delete-account.html">pagina de ștergere a contului</a>. Ștergerea contului șterge și progresul salvat în cont; cel de pe telefon se șterge odată cu datele aplicației.</li>
     </ul>
 
     <h2>Ce date există și unde sunt</h2>
     <ul>
-      <li><b>Progresul jocului</b> (nivelul eroului, resursele, casa, misiunile, setările, limba) este salvat într-un fișier local, <b>pe telefonul tău</b>. Dacă ești conectat cu Google, jocul păstrează o copie a progresului în contul tău (Firebase Firestore), ca să-l continui pe alt telefon; se șterge odată cu contul.</li>
+      <li><b>Progresul jocului</b> (nivelul eroului, resursele, casa, misiunile, setările, limba) este salvat într-un fișier local, <b>pe telefonul tău</b>. Dacă ești conectat cu Google (Android), jocul păstrează o copie a progresului în contul tău (Firebase Firestore), ca să-l continui pe alt telefon; se șterge odată cu contul.</li>
       <li>Dacă backup-ul Google al telefonului este pornit (Setări Android → Backup), Android include progresul în copia de rezervă a dispozitivului, păstrată de Google în contul tău, ca să-l regăsești pe un telefon nou sau după reinstalare. Noi nu avem acces la această copie. Dacă backup-ul e oprit și dezinstalezi jocul sau ștergi datele aplicației, progresul se pierde.</li>
+      <li>Pe <b>iPhone</b>, contul este doar de oaspete; progresul stă pe telefon și intră în backup-ul iCloud al telefonului, dacă acesta e pornit. Nici la el nu avem acces.</li>
       <li><b>Statistici anonime și rapoarte de erori</b> (doar dacă bifa „Statistici anonime” e pornită, implicit este):
         <ul>
           <li>evenimente din joc: nivel atins, misiuni terminate, bossi învinși, moartea eroului (cu numele mobului), obiecte făcute la forjă sau banc, capitolul vizitat, limba aleasă;</li>
-          <li>informații tehnice: modelul telefonului, versiunea Android, versiunea jocului, țara aproximativă, durata sesiunilor;</li>
+          <li>informații tehnice: modelul telefonului, versiunea sistemului de operare (Android sau iOS), versiunea jocului, țara aproximativă, durata sesiunilor;</li>
           <li>un identificator anonim al instalării (generat de Firebase, nu e legat de numele sau contul tău);</li>
           <li>rapoarte de erori (Firebase Crashlytics) când jocul se oprește neașteptat.</li>
         </ul>
@@ -59,18 +61,19 @@
       <li>Nu cerem numele tău real, locația, contactele, fotografiile sau alte date personale, și nu afișăm e-mailul altor jucători.</li>
       <li>Reclamele sunt doar la alegerea ta (le pornești tu, pentru recompense) și nu vindem datele tale.</li>
       <li>Nu creăm profiluri personale ale jucătorilor; statisticile sunt folosite doar agregat, pentru echilibrarea jocului și remedierea erorilor.</li>
-      <li>Jocul nu are cumpărături în aplicație.</li>
+      <li>Smaraldele se pot cumpăra cu bani reali doar prin <b>Google Play</b> (Android) sau <b>App Store</b> (iPhone). Plata o face magazinul; noi primim doar confirmarea comenzii (produsul și un identificator al comenzii), niciodată datele cardului.</li>
     </ul>
 
     <h2>Controlul tău</h2>
     <ul>
       <li><b>Setări → Statistici anonime</b>: oprește trimiterea statisticilor și a rapoartelor de erori.</li>
-      <li><b>Setări → Reclame personalizate</b>: alegi dacă reclamele pot fi personalizate după ID-ul de publicitate. ID-ul se poate reseta sau șterge din setările Android (Google → Reclame).</li>
+      <li><b>Setări → Reclame personalizate</b> (Android): alegi dacă reclamele pot fi personalizate după ID-ul de publicitate. ID-ul se poate reseta sau șterge din setările Android (Google → Reclame).</li>
+      <li><b>iPhone:</b> reclamele sunt întotdeauna nepersonalizate. Jocul nu cere permisiunea de urmărire (App Tracking Transparency) și nu folosește identificatorul de publicitate Apple (IDFA).</li>
       <li>Poți cere ștergerea datelor asociate instalării tale scriind la <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a>. Fiindcă datele sunt anonime, avem nevoie de identificatorul instalării sau de detalii care ne ajută să o găsim.</li>
     </ul>
 
     <h2>Permisiuni</h2>
-    <p>Jocul folosește doar permisiunile necesare funcționării pe Android: acces la internet (pentru statistici, progresul în cont, reclame și verificarea versiunii noi), ID-ul de publicitate (pentru reclame) și, pe Android 13+, notificări (reamintiri de misiuni zilnice, anunțuri de actualizări și evenimente; le poți opri din Setări). Nu cere acces la locație, microfon, cameră sau contacte.</p>
+    <p>Jocul folosește doar permisiunile necesare funcționării pe Android: acces la internet (pentru statistici, progresul în cont, reclame și verificarea versiunii noi), ID-ul de publicitate (pentru reclame) și, pe Android 13+, notificări (reamintiri de misiuni zilnice, anunțuri de actualizări și evenimente; le poți opri din Setări). Nu cere acces la locație, microfon, cameră sau contacte. Pe iPhone, jocul cere doar permisiunea pentru notificări, pe care o poți refuza.</p>
 
     <h2>Copii</h2>
     <p>Jocul nu este destinat copiilor sub 13 ani și nu colectează cu bună știință date de la ei.</p>
@@ -78,12 +81,12 @@
     <h2>Servicii ale terților</h2>
     <ul>
       <li><b>Google Firebase</b> (Authentication, Firestore, Analytics, Crashlytics, Cloud Messaging, Remote Config): descris mai sus.</li>
-      <li><b>Unity LevelPlay</b> (reclame cu recompensă, opționale): când alegi să vezi o reclamă, LevelPlay și rețelele de reclame partenere primesc ID-ul de publicitate al telefonului, adresa IP, informații despre dispozitiv și despre reclamele văzute, ca să afișeze reclama, să prevină frauda și să măsoare rezultatele. Reclamele sunt personalizate doar cu acordul tău (întrebat la prima reclamă, schimbabil în Setări). Vezi <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politica Unity</a>.</li>
-      <li><b>Google Play</b> poate colecta pe cont propriu date tehnice (de exemplu informații despre dispozitiv și erori) conform politicii Google. Acestea nu trec prin dezvoltator.</li>
+      <li><b>Unity LevelPlay și Unity Ads</b> (reclame cu recompensă, opționale): când alegi să vezi o reclamă, LevelPlay și rețelele de reclame partenere (de exemplu Unity Ads) primesc ID-ul de publicitate al telefonului, adresa IP, informații despre dispozitiv și despre reclamele văzute, ca să afișeze reclama, să prevină frauda și să măsoare rezultatele. Pe Android, reclamele sunt personalizate doar cu acordul tău (întrebat la prima reclamă, schimbabil în Setări). Pe iPhone, reclamele sunt doar nepersonalizate și nu se folosește IDFA. Vezi <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">politica Unity</a>.</li>
+      <li><b>Google Play</b> și <b>Apple App Store</b> pot colecta pe cont propriu date tehnice (de exemplu informații despre dispozitiv și erori) și procesează plățile, conform politicilor lor. Acestea nu trec prin dezvoltator.</li>
     </ul>
 
     <h2>Modificări</h2>
-    <p>Dacă politica se schimbă (de exemplu dacă adăugăm cumpărături), actualizăm această pagină și data de sus.</p>
+    <p>Dacă politica se schimbă (de exemplu când adăugăm funcții noi), actualizăm această pagină și data de sus.</p>
 
     <h2>Contact</h2>
     <p>Pentru întrebări despre această politică scrie-ne la <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a>.</p>
@@ -91,31 +94,33 @@
 
   <article lang="en" data-lang="en">
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 07.12.2026<br>
+    <p class="meta">Last updated: 22.12.2026<br>
       Developer: <b>Sergiu Oprea</b> · App: <b>Kalenoth</b> (<code>com.sergiu.kalenoth</code>)<br>
       Contact: <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a></p>
 
     <h2>In short</h2>
-    <p>Kalenoth has a <b>game account</b> (as a guest or with Google), needed for your hero's name and for the ideas and votes in events. We do not collect location, contacts, photos or other personal data. The game also sends <b>anonymous usage statistics and crash reports</b> through Google Firebase so we can improve it. You can turn this off at any time in <b>Settings → Anonymous statistics</b>. You can delete your account at any time in <b>Settings → Account → Delete account</b>.</p>
+    <p>Kalenoth has a <b>game account</b> (as a guest; on Android also with Google), needed for your hero's name, the chat, rankings, the PvP arena and the ideas and votes in events. We do not collect location, contacts, photos or other personal data. The game also sends <b>anonymous usage statistics and crash reports</b> through Google Firebase so we can improve it. You can turn this off at any time in <b>Settings → Anonymous statistics</b>. You can delete your account at any time in <b>Settings → Account → Delete account</b>.</p>
 
     <h2>The game account</h2>
     <ul>
       <li><b>As a guest:</b> we create an anonymous account (an identifier generated by Firebase Authentication) and a profile with the <b>hero name</b> you choose (3–16 characters; please do not use real personal data). We do not ask for an email.</li>
-      <li><b>With Google:</b> if you choose "Continue with Google" or "Link Google", Firebase Authentication receives an account identifier from Google and, in some cases, the associated email address. We do not use the email in the game and never show it to other players.</li>
-      <li><b>What other players see:</b> your hero name followed by a short number (for example "Ana #1234") on the <b>ideas you send</b> in events. Ideas and votes (like / dislike) are visible to all players.</li>
-      <li><b>What we store on our servers (Firebase / Google):</b> the account identifier, hero name, account type (guest or Google), creation and last activity dates, whether the account is blocked, and the ideas, votes and reports you submit.</li>
-      <li><b>Player content and moderation:</b> other players can report ideas in the game; ideas reported several times are hidden automatically, and we can hide or delete ideas and block or delete accounts that break the rules (insults, spam, personal data).</li>
+      <li><b>With Google (Android version only):</b> if you choose "Continue with Google" or "Link Google", Firebase Authentication receives an account identifier from Google and, in some cases, the associated email address. We do not use the email in the game and never show it to other players.</li>
+      <li><b>What other players see:</b> your hero name followed by a short number (for example "Ana #1234") on the <b>ideas you send</b> in events and on your <b>chat messages</b>. Ideas, votes (like / dislike) and chat messages (with your hero's level and class) are visible to all players. <b>Rankings</b> (events, fishing, PvP arena) show your hero name and score, and in the <b>PvP arena</b> other players fight a copy of your hero (level, class, gear, stats).</li>
+      <li><b>Chat:</b> you can write from hero level 5. The game shows only the last 50 messages, and we regularly delete messages older than <b>7 days</b> from the server. Please do not write personal data in the chat.</li>
+      <li><b>What we store on our servers (Firebase / Google):</b> the account identifier, hero name, account type (guest or Google), creation and last activity dates, whether the account is blocked, the ideas, votes, chat messages (until deleted, usually after 7 days) and reports you submit, your ranking scores and the copy of your hero used in the PvP arena.</li>
+      <li><b>Player content and moderation:</b> other players can report ideas and chat messages in the game, and any player can be blocked in the chat (the block is kept on your phone); a report sends us the message, its author and their name for review; ideas reported several times are hidden automatically, and we can hide or delete ideas and block or delete accounts that break the rules (insults, spam, personal data).</li>
       <li><b>Deleting your account:</b> in the game, <b>Settings → Account → Delete account</b> deletes the profile and the sign-in account. You can also ask for your ideas to be deleted, or for the account to be deleted without having the game installed, by writing to <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a> with your hero name, or through the <a href="delete-account.html">account deletion page</a>. Deleting the account also deletes the progress saved in it; the copy on your phone is deleted with the app data.</li>
     </ul>
 
     <h2>What data exists and where it is</h2>
     <ul>
-      <li><b>Game progress</b> (hero level, resources, house, quests, settings, language) is saved in a local file <b>on your phone</b>. If you sign in with Google, the game keeps a copy of your progress in your account (Firebase Firestore) so you can continue on another phone; it is deleted with the account.</li>
+      <li><b>Game progress</b> (hero level, resources, house, quests, settings, language) is saved in a local file <b>on your phone</b>. If you sign in with Google (Android), the game keeps a copy of your progress in your account (Firebase Firestore) so you can continue on another phone; it is deleted with the account.</li>
       <li>If your phone's Google backup is on (Android Settings → Backup), Android includes your progress in the device backup kept by Google in your account, so it comes back on a new phone or after reinstalling. We have no access to that backup. If backup is off and you uninstall the game or clear the app's data, your progress is lost.</li>
+      <li>On <b>iPhone</b>, the account is guest only; your progress stays on the phone and is included in the phone's iCloud backup if that is on. We have no access to that backup either.</li>
       <li><b>Anonymous statistics and crash reports</b> (only while the "Anonymous statistics" switch is on, which is the default):
         <ul>
           <li>game events: level reached, quests completed, bosses defeated, hero deaths (with the name of the mob), items crafted or smelted, chapter visited, chosen language;</li>
-          <li>technical information: phone model, Android version, game version, approximate country, session length;</li>
+          <li>technical information: phone model, operating system version (Android or iOS), game version, approximate country, session length;</li>
           <li>an anonymous installation identifier (generated by Firebase, not linked to your name or account);</li>
           <li>crash reports (Firebase Crashlytics) when the game stops unexpectedly.</li>
         </ul>
@@ -129,18 +134,19 @@
       <li>We do not ask for your real name, location, contacts, photos or other personal data, and we never show your email to other players.</li>
       <li>Ads play only when you choose to watch one (for rewards), and we do not sell your data.</li>
       <li>We do not build personal profiles of players; statistics are used only in aggregate, to balance the game and fix errors.</li>
-      <li>The game has no in-app purchases.</li>
+      <li>Emeralds can be bought with real money only through <b>Google Play</b> (Android) or the <b>App Store</b> (iPhone). The store handles the payment; we only receive the order confirmation (the product and an order identifier), never your card details.</li>
     </ul>
 
     <h2>Your control</h2>
     <ul>
       <li><b>Settings → Anonymous statistics</b>: turns off statistics and crash reports.</li>
-      <li><b>Settings → Personalised ads</b>: choose whether ads may be personalised using the advertising ID. You can reset or delete the ID in Android settings (Google → Ads).</li>
+      <li><b>Settings → Personalised ads</b> (Android): choose whether ads may be personalised using the advertising ID. You can reset or delete the ID in Android settings (Google → Ads).</li>
+      <li><b>iPhone:</b> ads are always non-personalised. The game does not ask for tracking permission (App Tracking Transparency) and does not use Apple's advertising identifier (IDFA).</li>
       <li>You can ask for the data tied to your installation to be deleted by writing to <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a>. Because the data is anonymous, we need the installation identifier or details that help us find it.</li>
     </ul>
 
     <h2>Permissions</h2>
-    <p>The game only uses the permissions Android needs to run it: internet access (for statistics, cloud progress, ads and checking for a new version), the advertising ID (for ads) and, on Android 13+, notifications (daily quest reminders, update and event announcements; you can turn them off in Settings). It does not ask for access to location, microphone, camera or contacts.</p>
+    <p>The game only uses the permissions Android needs to run it: internet access (for statistics, cloud progress, ads and checking for a new version), the advertising ID (for ads) and, on Android 13+, notifications (daily quest reminders, update and event announcements; you can turn them off in Settings). It does not ask for access to location, microphone, camera or contacts. On iPhone, the game only asks for permission to send notifications, which you can refuse.</p>
 
     <h2>Children</h2>
     <p>The game is not aimed at children under 13 and does not knowingly collect data from them.</p>
@@ -148,12 +154,12 @@
     <h2>Third-party services</h2>
     <ul>
       <li><b>Google Firebase</b> (Authentication, Firestore, Analytics, Crashlytics, Cloud Messaging, Remote Config): described above.</li>
-      <li><b>Unity LevelPlay</b> (optional rewarded ads): when you choose to watch an ad, LevelPlay and its partner ad networks receive the phone's advertising ID, IP address, device information and the ads you saw, to show the ad, prevent fraud and measure results. Ads are personalised only with your consent (asked at the first ad, changeable in Settings). See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</li>
-      <li><b>Google Play</b> may collect technical data on its own (for example device and crash information) under Google's policy. This does not pass through the developer.</li>
+      <li><b>Unity LevelPlay and Unity Ads</b> (optional rewarded ads): when you choose to watch an ad, LevelPlay and its partner ad networks (for example Unity Ads) receive the phone's advertising ID, IP address, device information and the ads you saw, to show the ad, prevent fraud and measure results. On Android, ads are personalised only with your consent (asked at the first ad, changeable in Settings). On iPhone, ads are non-personalised only and the IDFA is not used. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy policy</a>.</li>
+      <li><b>Google Play</b> and the <b>Apple App Store</b> may collect technical data on their own (for example device and crash information) and process payments, under their own policies. This does not pass through the developer.</li>
     </ul>
 
     <h2>Changes</h2>
-    <p>If this policy changes (for example if we add purchases), we will update this page and the date above.</p>
+    <p>If this policy changes (for example when we add new features), we will update this page and the date above.</p>
 
     <h2>Contact</h2>
     <p>For questions about this policy write to <a href="mailto:lightningbolt.gaming.opa@gmail.com">lightningbolt.gaming.opa@gmail.com</a>.</p>
